@@ -10,7 +10,7 @@ Copyright (C) 2026 Rick Langford (N8SDR). License: GPL-3. Source: [N8SDR1/STD](h
 
 STD is GPL v3.
 
-☣ **And Untreated!**
+<img src="https://n8sdr1.github.io/STD/untreated.png" alt="And Untreated!" width="460">
 
 ## Companions
 
