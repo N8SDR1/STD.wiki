@@ -60,4 +60,4 @@ STD is a 64-bit Windows application. The kit is Qt 6.11.1 MSVC (`C:\Qt\6.11.1\ms
 
 Practice safe radio. Wrap your connectors.
 
-![A Hermes-Lite 2+ on the bench, wrapped](https://n8sdr1.github.io/STD/screenshots/hermes-lite-std.png)
+<img src="https://n8sdr1.github.io/STD/screenshots/hermes-lite-std.png" width="480" alt="A Hermes-Lite 2+ on the bench, wrapped">
