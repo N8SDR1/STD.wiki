@@ -34,6 +34,7 @@ TX sends one of these when the operator presses TX or Tune. Opening the radio do
 | MFSK | 4, 8, 11, 16, 22, 31, 32, 64, 128. |
 | DominoEX | 4, 5, 8, 11, 16, 22. FEC off. |
 | Thor | 4, 5, 8, 11, 16, 22. K=7. |
+| MT63 | 500S, 500L, 1000S, 1000L, 2000S, 2000L. 64 carriers, Walsh code. |
 
 ## Receive only
 
@@ -41,7 +42,7 @@ TX sends one of these when the operator presses TX or Tune. Opening the radio do
 
 ## Still in progress
 
-**MT63** (500, 1000, and 2000 Hz, short and long) is not on the menu and does not key. **QPSK** and **8PSK** are not in this build. CW stays in Lyra.
+**QPSK** and **8PSK** are not in this build. CW stays in Lyra.
 
 JS8Call is later ([JS8Call-improved](https://js8call.com/JS8Call-improved/)). FLD-88 is queued.
 
