@@ -8,6 +8,10 @@ The real expansion is Shift, Tone, Decode. The other one is the joke. STD is a 6
 
 Copyright (C) 2026 Rick Langford (N8SDR). License: GPL-3. Source: [N8SDR1/STD](https://github.com/N8SDR1/STD). Web: [n8sdr1.github.io/STD](https://n8sdr1.github.io/STD/).
 
+STD is GPL v3.
+
+☣ **And Untreated!**
+
 ## Companions
 
 [Lyra](https://n8sdr1.github.io/Lyra-SDR-cpp/) is the transceiver. [SDRLogger+](https://n8sdr1.github.io/SDRLoggerPlus/) is the logbook. STD is the digimode console on the same TCI desk. CW stays in Lyra.
