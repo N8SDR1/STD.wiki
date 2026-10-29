@@ -47,10 +47,6 @@ JS8Call is later ([JS8Call-improved](https://js8call.com/JS8Call-improved/)). FL
 
 ## Macros
 
-The RST/LOG macro does not log. Fldigi's `<LOG>` tag is not implemented, so that button only inserts text. Details are on the [Macros](Macros) page.
-
-## Connect
-
-Connect sends `AUDIO_START:0`. Disconnect sends `AUDIO_STOP:0`. The text command START is never sent. `trx` goes out only when the operator presses TX or Tune. See [Connect](Connect).
+Supports importing Fldigi custom macros. Details are on the [Macros](Macros) page.
 
 Qt on Windows is 6.11.1 MSVC (`C:\Qt\6.11.1\msvc2022_64`).
