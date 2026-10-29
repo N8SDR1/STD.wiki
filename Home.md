@@ -1,6 +1,6 @@
 **Shift, Tone, Decode.** Software in testing. Version 0.1.0. Around the shack it also answers to **Sending Transmittal Disease**.
 
-The real expansion is Shift, Tone, Decode. The other one is the joke. STD is a Qt 6 digimode console for a TCI radio, currently in the contagious stage: it keys on the bench, it has not finished making the rounds, and the recommended treatment is another shot of bourbon while the modes get proved on the air.
+The real expansion is Shift, Tone, Decode. The other one is the joke. STD is a 64-bit Windows application, a Qt 6.11.1 MSVC digimode console for a TCI radio, currently in the contagious stage: it keys on the bench, it has not finished making the rounds, and the recommended treatment is another shot of bourbon while the modes get proved on the air.
 
 **STD: Help keep the infections spreading and buy us a shot of bourbon.**
 
@@ -49,4 +49,4 @@ JS8Call is later ([JS8Call-improved](https://js8call.com/JS8Call-improved/)). FL
 
 Supports importing Fldigi custom macros. Details are on the [Macros](Macros) page.
 
-Qt on Windows is 6.11.1 MSVC (`C:\Qt\6.11.1\msvc2022_64`).
+STD is a 64-bit Windows application. The kit is Qt 6.11.1 MSVC (`C:\Qt\6.11.1\msvc2022_64`).
