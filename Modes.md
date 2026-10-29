@@ -7,17 +7,18 @@ Connect sends `AUDIO_START:0`. The text command START is never sent. CW stays in
 | Menu | Rows | On the air path |
 | --- | --- | --- |
 | FT8, FT4, FT2 | one each | MSHV generator. 15 s, 7.5 s, 3.75 s. DIGU. |
-| JT65 | JT65A, JT65B, JT65C | 60 s. Tone 0 stays near 1270 Hz. DIGU. |
-| Q65 | Q65A, Q65B, Q65C, Q65D | 30 s. The tone follows the cursor. DIGU. |
 | Hell | Feld Hell, Slow Hell, Feld Hell X5, Feld Hell X9, FSK Hell, FSK Hell-105, Hell 80 | Fldigi column rates. [Hell notes](Hell). |
 | RTTY | one row, labeled RTTY | 45.45 baud, 170 Hz, 5 bits, 1.5 stop, mark high, reverse off. USOS: a space sends LTRS, then the space. There is no baud or shift submenu. |
 | PSK | PSK31, PSK63, PSK125, PSK250, PSK500, PSK1000 | BPSK. Symbol rates 31.25, 62.5, 125, 250, 500, 1000 baud. A zero reverses the phase. |
+| QPSK | QPSK31, QPSK63, QPSK125, QPSK250, QPSK500 | K=5 convolutional code. One dibit per varicode bit. 8PSK is not on the menu. |
 | Olivia | 4/250, 8/250, 8/500, 16/500, 16/1000, 32/1000 | Gray-coded tones. Baud 62.5, 31.25, 62.5, 31.25, 62.5, 31.25. |
 | Contestia | the same six | Same shape as Olivia, Contestia scramble. |
-| MFSK | MFSK4, 8, 11, 16, 22, 31, 32, 64, 128 | NASA K=7, varicode, diagonal interleaver. |
-| DominoEX | 4, 5, 8, 11, 16, 22 | 18-tone incremental keying. FEC is off. |
-| Thor | 4, 5, 8, 11, 16, 22 | NASA K=7, varicode, 4 by 10 interleaver, 18-tone incremental keying. |
+| MFSK | MFSK4, 8, 11, 16, 22, 31, 32, 64, 64L, 128, 128L | NASA K=7, varicode, diagonal interleaver. The L rows use the long interleaver. |
+| DominoEX | Micro, 4, 5, 8, 11, 16, 22 | 18-tone incremental keying. FEC is off. Micro is 2 baud. |
+| Thor | 4, 5, 8, 11, 16, 22, 25x4, 50x1, 50x2, 100 | Slow speeds are NASA K=7. 25x4, 50x1, 50x2, and 100 are IEEE K=15. 18-tone incremental keying. |
 | MT63 | 500S, 500L, 1000S, 1000L, 2000S, 2000L | 64 carriers, Walsh code, short or long interleave. Centered on the cursor. |
+| JS8 | one row, labeled JS8 | JS8Call-improved Normal. 15 s, 50 Hz, JS8 Costas. The transmit box is the payload. |
+| WSPR | one row, labeled WSPR | WSPR-2 from WSJT-X and JTDX. Even UTC minutes. Tx power, Tx Pct, Band Hopping. Locator is Options → User. |
 
 TX or Tune is what sends `trx`. An empty line does not key.
 
@@ -25,17 +26,20 @@ TX or Tune is what sends `trx`. An empty line does not key.
 
 **WEFAX-576.** IOC 576, 120 lines per minute. Black is 400 Hz below the cursor and white is 400 Hz above it. Pictures can be saved. TX does not send this mode, and START is never sent.
 
+## PSK Reporter
+
+In this build. Options → PSK Reporter map opens the map for the callsign already saved under Options → User. Options → Network Configuration can upload a spot after a decode. That upload stays off until Enable is checked. There is no second callsign or locator. It does not send START, and it does not key.
+
 ## Not on the menu
 
 These do not key.
 
-- **QPSK and 8PSK.** Not written. They will use Fldigi's convolutional code.
-- **MFSK64L, MFSK128L, DominoEX Micro, Thor Micro.** Absent on purpose.
-- **Thor 25x4, Thor 50x1, Thor 50x2, Thor 100.** Those speeds use a K=15 code and stay off until a character round-trips.
-- MSHV modes still outside this program (MSK144, MSKMS, JTMS, FSK441, FSK315, ISCAT-A, ISCAT-B, JT6M, and PI4) stay listed in [mshv-modes.md](https://github.com/N8SDR1/STD/blob/main/docs/mshv-modes.md) until they are implemented.
+- **8PSK.** A different constellation from QPSK. Not on the menu.
+- **Thor Micro.** Not in this build.
+- MSHV modes still outside this program (MSK144, Q65, JT65, and the rest) stay listed in [mshv-modes.md](https://github.com/N8SDR1/STD/blob/main/docs/mshv-modes.md) until they are implemented.
 
 CW stays in Lyra.
 
 ## Later
 
-JS8Call is later, from [JS8Call-improved](https://js8call.com/JS8Call-improved/). FLD-88 is queued. Neither is in this build.
+FLD-88 is queued. It is not in this build. JS8 Fast, Turbo, Slow, and Ultra are a different symbol clock and are not on the menu.
