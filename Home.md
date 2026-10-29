@@ -14,8 +14,6 @@ Copyright (C) 2026 Rick Langford (N8SDR). License: GPL-3. Source: [N8SDR1/STD](h
 
 ## Screenshots
 
-These pictures come from [screenshots/landingpage](https://github.com/N8SDR1/STD/tree/main/screenshots/landingpage). The Pages site serves the same files.
-
 ![STD on 20 m FT8](https://n8sdr1.github.io/STD/screenshots/std-ft8.png)
 
 ![STD transmitting on 20 m FT8](https://n8sdr1.github.io/STD/screenshots/std-ft8-tx.png)
