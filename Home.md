@@ -51,3 +51,9 @@ JS8Call is later ([JS8Call-improved](https://js8call.com/JS8Call-improved/)). FL
 Supports importing Fldigi custom macros. Details are on the [Macros](Macros) page.
 
 STD is a 64-bit Windows application. The kit is Qt 6.11.1 MSVC (`C:\Qt\6.11.1\msvc2022_64`).
+
+## Safe radio
+
+Practice safe radio. Wrap your connectors.
+
+![A Hermes-Lite 2+ on the bench, wrapped](https://n8sdr1.github.io/STD/screenshots/hermes-lite-std.png)
