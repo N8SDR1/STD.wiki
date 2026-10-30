@@ -53,7 +53,7 @@ In this build. The map uses the callsign already saved under Options → User. U
 
 ## WSPRnet
 
-In this build. Options → WSPRnet reports opens the page of stations reported by the callsign already saved under Options → User. Options → Network Configuration can post each WSPR station STD decodes. That post stays off until Enable WSPRnet is checked. WSPRnet does not ask for a password or a key. There is no second callsign or locator. It does not post your own transmission. It does not send START, and it does not key.
+In this build. Options → WSPRnet reports opens the page of stations reported by the callsign already saved under Options → User. Options → Network Configuration can post each WSPR station STD decodes. That post stays off until WSPRnet is set to On. WSPRnet does not ask for a password or a key. There is no second callsign or locator. It does not post your own transmission. It does not send START, and it does not key.
 
 ## Still in progress
 

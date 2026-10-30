@@ -18,7 +18,7 @@ Connect sends `AUDIO_START:0`. The text command START is never sent. CW stays in
 | Thor | 4, 5, 8, 11, 16, 22, 25x4, 50x1, 50x2, 100 | Slow speeds are NASA K=7. 25x4, 50x1, 50x2, and 100 are IEEE K=15. 18-tone incremental keying. |
 | MT63 | 500S, 500L, 1000S, 1000L, 2000S, 2000L | 64 carriers, Walsh code, short or long interleave. Centered on the cursor. |
 | JS8 | one row, labeled JS8 | JS8Call-improved Normal. 15 s, 50 Hz, JS8 Costas. The transmit box is the payload. |
-| WSPR | one row, labeled WSPR | WSPR-2 from WSJT-X and JTDX. Even UTC minutes. Tx power, Tx Pct, Band Hopping. Locator is Options → User. Receive titles stay above the scrolling rows: Time, dB, DT, Frequency, Drift, Call, Locator, Report. DT is the time offset. Report is the dBm in the message. Heard stations can be posted to WSPRnet when Enable WSPRnet is checked. |
+| WSPR | one row, labeled WSPR | WSPR-2 from WSJT-X and JTDX. Even UTC minutes. Tx power, Tx Pct, Band Hopping. Locator is Options → User. Receive titles stay above the scrolling rows: Time, dB, DT, Frequency, Drift, Call, Locator, Report. DT is the time offset. Report is the dBm in the message. Heard stations can be posted to WSPRnet when WSPRnet is set to On. |
 
 TX or Tune is what sends `trx`. An empty line does not key.
 
@@ -32,7 +32,7 @@ In this build. Options → PSK Reporter map opens the map for the callsign alrea
 
 ## WSPRnet
 
-In this build. Options → WSPRnet reports opens the page of stations reported by the callsign already saved under Options → User. Options → Network Configuration can post each WSPR station STD decodes. That post stays off until Enable WSPRnet is checked. WSPRnet does not ask for a password or a key. There is no second callsign or locator. It does not post your own transmission. It does not send START, and it does not key.
+In this build. Options → WSPRnet reports opens the page of stations reported by the callsign already saved under Options → User. Options → Network Configuration can post each WSPR station STD decodes. That post stays off until WSPRnet is set to On. WSPRnet does not ask for a password or a key. There is no second callsign or locator. It does not post your own transmission. It does not send START, and it does not key.
 
 ## Not on the menu
 
