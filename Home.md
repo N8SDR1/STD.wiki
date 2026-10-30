@@ -32,7 +32,7 @@ TX sends one of these when the operator presses TX or Tune. Opening the radio do
 | --- | --- |
 | FT8, FT4, FT2 | 15 s, 7.5 s, and 3.75 s. DIGU. MSHV generator. |
 | Hell | Feld, Slow, X5, X9, FSK, FSK-105, and Hell 80, each at its Fldigi column rate. See [Hell](Hell). |
-| RTTY | One row. 45.45 baud, 170 Hz, mark high. |
+| RTTY | One row. Shift, baud, shaped keying, Reverse, and ITA-2 are on the transmit pane. 45.45 baud and 170 Hz are selected. Mark is high unless Reverse is on. |
 | BPSK | PSK31, 63, 125, 250, 500, 1000. |
 | QPSK | QPSK31 through QPSK500. K=5. 8PSK is not in this build. |
 | Olivia and Contestia | 4/250, 8/250, 8/500, 16/500, 16/1000, 32/1000. |
