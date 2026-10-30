@@ -41,7 +41,7 @@ TX sends one of these when the operator presses TX or Tune. Opening the radio do
 | Thor | 4, 5, 8, 11, 16, and 22 are K=7. 25x4, 50x1, 50x2, and 100 are K=15. Thor Micro is not in this build. |
 | MT63 | 500S, 500L, 1000S, 1000L, 2000S, 2000L. 64 carriers, Walsh code. |
 | JS8 | JS8Call-improved Normal. 15 s, 50 Hz. The transmit box is the payload. |
-| WSPR | WSPR-2 from WSJT-X and JTDX. Even UTC minutes. The locator is Options → User. Column titles stay above the scrolling rows. |
+| WSPR | WSPR-2 from WSJT-X and JTDX. Even UTC minutes. The locator is Options → User. Column titles stay above the scrolling rows. Heard stations can be posted to WSPRnet. |
 
 ## Receive only
 
@@ -50,6 +50,10 @@ TX sends one of these when the operator presses TX or Tune. Opening the radio do
 ## PSK Reporter
 
 In this build. The map uses the callsign already saved under Options → User. Upload after a decode stays off until Enable is checked under Options → Network Configuration. There is no second callsign. It does not send START.
+
+## WSPRnet
+
+In this build. Options → WSPRnet reports opens the page of stations reported by the callsign already saved under Options → User. Options → Network Configuration can post each WSPR station STD decodes. That post stays off until Enable WSPRnet is checked. WSPRnet does not ask for a password or a key. There is no second callsign or locator. It does not post your own transmission. It does not send START, and it does not key.
 
 ## Still in progress
 
