@@ -40,7 +40,7 @@ TX sends one of these when the operator presses TX or Tune. Opening the radio do
 | DominoEX | Micro, 4, 5, 8, 11, 16, 22. FEC off. Micro is 2 baud. |
 | Thor | 4, 5, 8, 11, 16, and 22 are K=7. 25x4, 50x1, 50x2, and 100 are K=15. Thor Micro is not in this build. |
 | MT63 | 500S, 500L, 1000S, 1000L, 2000S, 2000L. 64 carriers, Walsh code. |
-| JS8 | JS8Call-improved Normal. 15 s, 50 Hz. The transmit box is the payload. |
+| JS8 | JS8Call-improved Normal. 15 s, 50 Hz. TX waits for the next 15 s UTC period and sends one frame, starting half a second in. A longer message continues on the following periods. Changing mode clears the receive and transmit panes. |
 | WSPR | WSPR-2 from WSJT-X and JTDX. Even UTC minutes. The locator is Options → User. Column titles stay above the scrolling rows. Heard stations can be posted to WSPRnet. |
 
 ## Receive only
