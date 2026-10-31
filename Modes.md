@@ -20,6 +20,8 @@ Connect sends `AUDIO_START:0`. The text command START is never sent. CW stays in
 | JS8 | one row, labeled JS8 | JS8Call-improved Normal. 15 s, 50 Hz, JS8 Costas. TX waits for the next 15 s UTC period and sends one frame, starting half a second in. A longer message continues on the following periods, one frame each. The transmit box is the payload. Changing mode clears the receive and transmit panes. |
 | WSPR | one row, labeled WSPR | WSPR-2 from WSJT-X and JTDX. Even UTC minutes. Tx power, Tx Pct, Band Hopping. Locator is Options → User. Receive titles stay above the scrolling rows: Time, dB, DT, Frequency, Drift, Call, Locator, Report. DT is the time offset. Report is the dBm in the message. Heard stations can be posted to WSPRnet when WSPRnet is set to On. |
 
+Olivia, Contestia, MFSK, DominoEX, and Thor keep a received line break and print Latin-1. Olivia sends a byte above 127 as 127 and then the low 7 bits. SQL on the status row drops a character when the level is above the decoder meter. AFC stays off until you turn it on. It follows those tones inside the passband and leaves the cursor where you clicked. Connect still sends AUDIO_START:0. START is never sent.
+
 TX or Tune is what sends `trx`. An empty line does not key.
 
 ## Receive only

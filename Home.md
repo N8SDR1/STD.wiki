@@ -43,6 +43,8 @@ TX sends one of these when the operator presses TX or Tune. Opening the radio do
 | JS8 | JS8Call-improved Normal. 15 s, 50 Hz. TX waits for the next 15 s UTC period and sends one frame, starting half a second in. A longer message continues on the following periods. Changing mode clears the receive and transmit panes. |
 | WSPR | WSPR-2 from WSJT-X and JTDX. Even UTC minutes. The locator is Options → User. Column titles stay above the scrolling rows. Heard stations can be posted to WSPRnet. |
 
+Olivia, Contestia, MFSK, DominoEX, and Thor keep a received line break and print Latin-1. SQL and AFC for those modes are on the status row. AFC stays off until you turn it on. START is never sent.
+
 ## Receive only
 
 **WEFAX-576** receives (IOC 576, 120 lines per minute). It does not key, and it does not send START.
