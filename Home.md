@@ -47,7 +47,7 @@ Olivia and Contestia find the FEC block on their own and look a few tone spacing
 
 ## Receive only
 
-**WEFAX-576** receives (IOC 576, 120 lines per minute). It does not key, and it does not send START.
+**WEFAX-576** receives (IOC 576, 120 lines per minute). A 300 Hz start tone opens the picture, a 450 Hz stop tone saves it, and Slant corrects the clock. It does not key, and it does not send START.
 
 ## PSK Reporter
 

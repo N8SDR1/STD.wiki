@@ -26,7 +26,7 @@ TX or Tune is what sends `trx`. An empty line does not key.
 
 ## Receive only
 
-**WEFAX-576.** IOC 576, 120 lines per minute. Black is 400 Hz below the cursor and white is 400 Hz above it. Pictures can be saved. TX does not send this mode, and START is never sent.
+**WEFAX-576.** IOC 576, 120 lines per minute. Black is 400 Hz below the cursor and white is 400 Hz above it. Reception mixes to the cursor, filters, then reads the FM. A 300 Hz start tone opens each picture and a 450 Hz stop tone saves it. Slant, next to Save, corrects the sound-card clock in percent. Pictures can be saved. TX does not send this mode, and START is never sent.
 
 ## PSK Reporter
 
