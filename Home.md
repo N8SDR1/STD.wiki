@@ -43,7 +43,7 @@ TX sends one of these when the operator presses TX or Tune. Opening the radio do
 | JS8 | JS8Call-improved Normal. 15 s, 50 Hz. TX waits for the next 15 s UTC period and sends one frame, starting half a second in. A longer message continues on the following periods. Changing mode clears the receive and transmit panes. |
 | WSPR | WSPR-2 from WSJT-X and JTDX. Even UTC minutes. The locator is Options → User. Column titles stay above the scrolling rows. Heard stations can be posted to WSPRnet. |
 
-Olivia and Contestia find the FEC block on their own and look a few tone spacings either side of the cursor. Olivia, Contestia, MFSK, DominoEX, and Thor keep a received line break and print Latin-1. SQL and AFC for those modes are on the status row. AFC stays off until you turn it on. Start tones on the transmit row sends the Olivia, Contestia, and MT63 tuning tones and stays on until you turn it off. MT63 keeps a line break and prints Latin-1. START is never sent.
+Olivia and Contestia find the FEC block on their own and look a few tone spacings either side of the cursor. DominoEX and Thor still print when the cursor is a fraction of a tone off. Olivia, Contestia, MFSK, DominoEX, and Thor keep a received line break and print Latin-1. SQL and AFC for those modes are on the status row. AFC stays off until you turn it on. Start tones on the transmit row sends the Olivia, Contestia, and MT63 tuning tones and stays on until you turn it off. MT63 keeps a line break and prints Latin-1. START is never sent.
 
 ## Receive only
 
