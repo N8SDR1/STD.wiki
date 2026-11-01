@@ -1,4 +1,4 @@
-**Shift, Tone, Decode.** Software in testing. Version 0.1.2. Around the shack it also answers to **Sending Transmittal Disease**.
+**Shift, Tone, Decode.** Software in testing. Version 0.1.3. Around the shack it also answers to **Sending Transmittal Disease**.
 
 The real expansion is Shift, Tone, Decode. The other one is the joke. STD is a 64-bit Windows application, a Qt 6.11.1 MSVC digimode console for a TCI radio, currently in the contagious stage: it keys on the bench, it has not finished making the rounds, and the recommended treatment is another shot of bourbon while the modes get proved on the air.
 
@@ -33,7 +33,7 @@ TX sends one of these when the operator presses TX or Tune. Opening the radio do
 | FT8, FT4, FT2 | 15 s, 7.5 s, and 3.75 s. DIGU. MSHV generator. The Tx line that goes out next is a green biohazard sign. |
 | JT65 | JT65A, JT65B, and JT65C. 60 s. Tone 0 stays near 1270 Hz. DIGU. |
 | Q65 | Q65A, Q65B, Q65C, and Q65D. 30 s. The tone follows the cursor. DIGU. |
-| Hell | Feld, Slow, X5, X9, FSK, FSK-105, and Hell 80. Feld Hell's raised-cosine edge is then limited to the 245 Hz channel. The marker is centered on the carrier. Reverse video flips the tape. See [Hell](Hell). |
+| Hell | Feld, Slow, X5, X9, FSK, FSK-105, and Hell 80. Feld Hell's raised-cosine edge is then limited to the 245 Hz channel. The marker is centered on the carrier. Reverse video flips the tape. A full width scrolls into the tape history, and Save tape writes a PNG. See [Hell](Hell). |
 | RTTY | One row. Shift, baud, shaped keying, Reverse, and ITA-2 are on the transmit pane. 45.45 baud and 170 Hz are selected. Mark is high unless Reverse is on. |
 | BPSK | PSK31, 63, 125, 250, 500, 1000. |
 | QPSK | QPSK31 through QPSK500. K=5. 8PSK is not in this build. |
@@ -71,7 +71,7 @@ FLD-88 is queued. JS8 Fast, Turbo, Slow, and Ultra are not on the menu. Thor Mic
 
 ## Macros
 
-Supports importing Fldigi custom macros. Name, QTH (the station city), Antenna, and Power under Options → User fill the matching tags. An empty box erases the tag. Details are on the [Macros](Macros) page.
+Supports importing Fldigi custom macros. Keyboard modes have a QSO bar for the station being worked. Auto RST can fill the report you send from the S-meter. Log writes the ADIF file. Details are on the [Macros](Macros) page.
 
 STD is a 64-bit Windows application. The kit is Qt 6.11.1 MSVC (`C:\Qt\6.11.1\msvc2022_64`).
 
