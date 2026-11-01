@@ -1,4 +1,4 @@
-**Shift, Tone, Decode.** Software in testing. Version 0.1.1. Around the shack it also answers to **Sending Transmittal Disease**.
+**Shift, Tone, Decode.** Software in testing. Version 0.1.2. Around the shack it also answers to **Sending Transmittal Disease**.
 
 The real expansion is Shift, Tone, Decode. The other one is the joke. STD is a 64-bit Windows application, a Qt 6.11.1 MSVC digimode console for a TCI radio, currently in the contagious stage: it keys on the bench, it has not finished making the rounds, and the recommended treatment is another shot of bourbon while the modes get proved on the air.
 
@@ -33,7 +33,7 @@ TX sends one of these when the operator presses TX or Tune. Opening the radio do
 | FT8, FT4, FT2 | 15 s, 7.5 s, and 3.75 s. DIGU. MSHV generator. The Tx line that goes out next is a green biohazard sign. |
 | JT65 | JT65A, JT65B, and JT65C. 60 s. Tone 0 stays near 1270 Hz. DIGU. |
 | Q65 | Q65A, Q65B, Q65C, and Q65D. 30 s. The tone follows the cursor. DIGU. |
-| Hell | Feld, Slow, X5, X9, FSK, FSK-105, and Hell 80, each at its Fldigi column rate. See [Hell](Hell). |
+| Hell | Feld, Slow, X5, X9, FSK, FSK-105, and Hell 80. Feld Hell's raised-cosine edge is then limited to the 245 Hz channel. The marker is centered on the carrier. Reverse video flips the tape. See [Hell](Hell). |
 | RTTY | One row. Shift, baud, shaped keying, Reverse, and ITA-2 are on the transmit pane. 45.45 baud and 170 Hz are selected. Mark is high unless Reverse is on. |
 | BPSK | PSK31, 63, 125, 250, 500, 1000. |
 | QPSK | QPSK31 through QPSK500. K=5. 8PSK is not in this build. |
@@ -42,14 +42,14 @@ TX sends one of these when the operator presses TX or Tune. Opening the radio do
 | DominoEX | Micro, 4, 5, 8, 11, 16, 22. FEC off. Micro is 2 baud. |
 | Thor | 4, 5, 8, 11, 16, and 22 are K=7. 25x4, 50x1, 50x2, and 100 are K=15. Thor Micro is not in this build. |
 | MT63 | 500S, 500L, 1000S, 1000L, 2000S, 2000L. 64 carriers, Walsh code. |
-| JS8 | JS8Call-improved Normal. 15 s, 50 Hz. TX waits for the next 15 s UTC period and sends one frame, starting half a second in. A longer message continues on the following periods. Receive searches a fraction of a symbol, corrects the frame with the LDPC code, and prints every JS8 signal in the passband. Changing mode clears the receive and transmit panes. |
-| WSPR | WSPR-2 from WSJT-X and JTDX. Even UTC minutes. The locator is Options → User. Column titles stay above the scrolling rows. Heard stations can be posted to WSPRnet. |
+| JS8 | JS8Call-improved Normal. 15 s, 50 Hz. Band activity, the conversation, and call activity, with HB, CQ, Reply, SNR?, INFO?, STATUS?, GRID?, Directed, and Deselect. Heartbeat, CQ, and directed frames go out at the next 15 s UTC period, one frame each. A longer message continues on the following periods. Reply and Deselect do not key. Receive searches a fraction of a symbol, corrects the frame with the LDPC code, and prints every JS8 signal in the passband. |
+| WSPR | WSPR-2 from WSJT-X and JTDX. Even UTC minutes. The locator is Options → User. Column titles stay above the scrolling rows. Decodes stay in the receive colour, and a rule separates the periods. Heard stations can be posted to WSPRnet, and those messages show only while WSPR is the mode. |
 
 JS8 receive follows the 15 s period, searches a fraction of a symbol and a couple of hertz, corrects the frame with the LDPC code, and prints every JS8 signal it hears in the passband. Olivia and Contestia find the FEC block on their own and look a few tone spacings either side of the cursor. DominoEX and Thor still print when the cursor is a fraction of a tone off. MFSK ignores a carrier that sits on one tone. Olivia, Contestia, MFSK, DominoEX, and Thor keep a received line break and print Latin-1. SQL and AFC for those modes are on the status row. AFC stays off until you turn it on. Start tones on the transmit row sends the Olivia, Contestia, and MT63 tuning tones and stays on until you turn it off. MT63 keeps a line break and prints Latin-1. The waterfall uses Floor, Range, Auto, and Flatten. START is never sent.
 
 ## Receive only
 
-**WEFAX-576** receives (IOC 576, 120 lines per minute). A 300 Hz start tone opens the picture, a 450 Hz stop tone saves it, and Slant corrects the clock in parts per million, 10 ppm a step. It does not key, and it does not send START.
+**WEFAX-576** receives (IOC 576, 120 lines per minute). Stations are listed by ITU region, with NOAA hours on the frequencies that have them. A click sets the dial 1.9 kHz under the assigned frequency, USB, marker 1900 Hz. Start opens a chart already running, a click sets the left edge, and Fit, Auto save, and Open folder are on that screen. A 300 Hz start tone opens the picture, a 450 Hz stop tone saves it, and Slant corrects the clock in parts per million, 10 ppm a step. It does not key, and it does not send START.
 
 ## PSK Reporter
 
@@ -71,7 +71,7 @@ FLD-88 is queued. JS8 Fast, Turbo, Slow, and Ultra are not on the menu. Thor Mic
 
 ## Macros
 
-Supports importing Fldigi custom macros. Details are on the [Macros](Macros) page.
+Supports importing Fldigi custom macros. Name, QTH (the station city), Antenna, and Power under Options → User fill the matching tags. An empty box erases the tag. Details are on the [Macros](Macros) page.
 
 STD is a 64-bit Windows application. The kit is Qt 6.11.1 MSVC (`C:\Qt\6.11.1\msvc2022_64`).
 
