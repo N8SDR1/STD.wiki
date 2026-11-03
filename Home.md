@@ -73,9 +73,9 @@ FLD-88 is queued. JS8 Fast, Turbo, Slow, and Ultra are not on the menu. Thor Mic
 
 A macro's own tags decide the click. TX keys when Macros key is on. A macro without TX adds to the transmit box so macros chain. WX sends local weather from Open-Meteo, an NWS station, or an Ambient or Ecowitt station. Details are on the [Macros](Macros) page.
 
-Options → Speech reads the keyboard modes aloud with a Windows voice, not through the radio. Talk does the reverse with a Whisper model on the CPU. Hold Talk and the words go into the transmit box. Talk does not key. My words and Corrections teach it.
+Options → Speech has Receive and Transmit. Talk holds on the transmit panel and puts the words in the transmit box. It uses the PC microphone, never the radio, and it does not key. Receive reads the keyboard modes aloud with a Windows voice, not through the radio. Hell, JS8, and the FT8 family are not read. Read received text aloud is off until you turn it on. START is never sent.
 
-Options → Lookup can add a second ADIF file and HamQTH or QRZ. They fill empty QSO-bar fields. Options → Contest Mode (RTTY, PSK, Hell) is off until you turn it on. RTTY, PSK, and QPSK send live. Options → TX Confirmation If 73 Or RR73, on by default, answers their RR73 with 73 in MA Std and MA DX.
+Options → Lookup can add a second ADIF file and HamQTH or QRZ. They fill empty QSO-bar fields. Contest mode is off until you tick it. The list is ARRL RTTY Roundup, CQ WW RTTY, NA RTTY Sprint, ARRL Field Day, Feld Hell sprint, Serial number, and Custom. Run and S&P each have F1 to F8. A message keys only when Macros key is on. START is never sent. RTTY, PSK, and QPSK send live. Options → TX Confirmation If 73 Or RR73, on by default, answers their RR73 with 73 in MA Std and MA DX.
 
 Options → Log Options can link a logger over WSJT-X UDP. It sends decodes and Status. Accept requests lets a click in the logger work that station. The link does not log by itself. See [Connect](Connect).
 
