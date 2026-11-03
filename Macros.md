@@ -1,5 +1,11 @@
 Supports importing Fldigi custom macros.
 
+A macro's own tags decide what a click does. TX keys (a triangle on the button) when Macros key is on. RX returns after the text. A macro without TX adds to the end of the transmit box, so macros chain. Macros key is the lock. LOG, CLRQSO, CLRRX, INCR, and DECR run once a keyed macro's text has gone out. Halt skips them. TIMER listens and repeats until you type, click, or hear your call. An empty field stops a keyed macro. Hover a button to see what will go out.
+
+Options → Weather fills WX, and WX_TEMP, WX_COND, WX_WIND, and WX_HUM, from Open-Meteo, an NWS station, or an Ambient Weather or Ecowitt station. It fetches while that option is on.
+
+XOUT (or EXCH) is your contest exchange. XIN is theirs. Contest mode is off until you turn it on. See the contest notes in the repository.
+
 ## What is filled in
 
 `<MYCALL>` becomes the call saved under Options â†’ User. `<MYLOC>` and `<MYGRID>` become that locator. Those two rows are the only ones for the callsign and the locator.
@@ -63,7 +69,7 @@ On a keyboard mode that button also logs the QSO. An empty Call logs nothing.
 
 ## When a QSO is stored
 
-The QSO bar Log button, and `<LOG>` or `<LNW>` on a keyboard mode, write the bar immediately. They do not wait for 73.
+The QSO bar Log button writes the bar immediately. LOG and LNW inside a macro run once the text has gone out. They do not wait for 73.
 
 A second path, the FT8-family exchange, runs after a transmission, and only when all of these are true:
 

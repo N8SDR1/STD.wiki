@@ -28,6 +28,10 @@ or `modulation:0,digl`. That sideband command is not START, and it does not key.
 
 The text command START is never sent.
 
+## Logger link
+
+Options → Log Options → Link to a logger over WSJT-X UDP sends decodes and a Status message the way WSJT-X does, so SDRLogger+, GridTracker, JTAlert, and Log4OM see STD. Accept requests, on by default with the link, hears Reply, Halt Tx, and Free Text on that socket. A click on a decode in the logger works that station in STD. Requests for another program are ignored. The link does not log by itself. Tick WSJT-X UDP logged QSO for SDRLogger+, and leave logged ADIF off. The first address is 127.0.0.1 port 2237. It stays off until you turn the link on. START is never sent.
+
 ## What this program does not do
 
 CW stays in Lyra. STD does not send CW.

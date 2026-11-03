@@ -1,4 +1,4 @@
-**Shift, Tone, Decode.** Software in testing. Version 0.1.4. Around the shack it also answers to **Sending Transmittal Disease**.
+**Shift, Tone, Decode.** Software in testing. Version 0.1.5. Around the shack it also answers to **Sending Transmittal Disease**.
 
 The real expansion is Shift, Tone, Decode. The other one is the joke. STD is a 64-bit Windows application, a Qt 6.11.1 MSVC digimode console for a TCI radio, currently in the contagious stage: it keys on the bench, it has not finished making the rounds, and the recommended treatment is another shot of bourbon while the modes get proved on the air.
 
@@ -69,9 +69,17 @@ File → Backup settings saves layouts and the callsign and locator already stor
 
 FLD-88 is queued. JS8 Fast, Turbo, Slow, and Ultra are not on the menu. Thor Micro is not in this build.
 
-## Macros
+## Macros, speech, and the log
 
-Supports importing Fldigi custom macros. Keyboard modes have a QSO bar for the station being worked. Auto RST can fill the report you send from the S-meter. Log writes the ADIF file. Details are on the [Macros](Macros) page.
+A macro's own tags decide the click. TX keys when Macros key is on. A macro without TX adds to the transmit box so macros chain. WX sends local weather from Open-Meteo, an NWS station, or an Ambient or Ecowitt station. Details are on the [Macros](Macros) page.
+
+Options → Speech reads the keyboard modes aloud with a Windows voice, not through the radio. Talk does the reverse with a Whisper model on the CPU. Hold Talk and the words go into the transmit box. Talk does not key. My words and Corrections teach it.
+
+Options → Lookup can add a second ADIF file and HamQTH or QRZ. They fill empty QSO-bar fields. Options → Contest Mode (RTTY, PSK, Hell) is off until you turn it on. RTTY, PSK, and QPSK send live. Options → TX Confirmation If 73 Or RR73, on by default, answers their RR73 with 73 in MA Std and MA DX.
+
+Options → Log Options can link a logger over WSJT-X UDP. It sends decodes and Status. Accept requests lets a click in the logger work that station. The link does not log by itself. See [Connect](Connect).
+
+Keyboard modes have a QSO bar for the station being worked. Auto RST can fill the report you send from the S-meter. Log writes the ADIF file.
 
 STD is a 64-bit Windows application. The kit is Qt 6.11.1 MSVC (`C:\Qt\6.11.1\msvc2022_64`).
 
