@@ -16,6 +16,12 @@ Heard shows the callsign read from the other station's end-of-over. Offset shows
 
 Drive 100 is the FreeDV app's level. Set it so ALC barely moves. BPF is the V2 modem band-pass. V1 sends without one. Mic NR runs RNNoise on the microphone before the encoder. BW expand runs the Opus bandwidth expander on decoded speech. Both are on by default.
 
+## Dial and the microphone
+
+The top bar shows the radio dial in every mode, including JS8. The border is green while receiving, red while transmitting, and gray when the radio is not connected. The digits are centered. DIGU or DIGL is in the box. The box does not tune and does not key.
+
+Under the band chips the row is Mic, Gain, the speech-level bar, Drive, Mic NR, Speaker, Volume, BW expand, then Analog. Gain is 0 to 30 dB before the leveler. 0 leaves the microphone as Windows set it. The bar shows speech peaks after the leveler, from 0 to 1, with a mark at half scale. The trace beside SNR is the last 3 minutes, from -10 to 35 dB. Drive is the modem level and does not move the bar.
+
 ## Scan
 
 Scan steps the FreeDV Reporter calling dials from 160 m to 10 m. Dwell is 5 to 30 seconds. Stay on sync stops on the first RADE station heard. Right-click Scan to check All bands or any of 160, 80, 60, 40, 20, 17, 15, 12, and 10 m. Extra dials on a band are scanned after that band's reporter dials. A band click, TX, or a mode change stops it. Scan only moves the dial.
