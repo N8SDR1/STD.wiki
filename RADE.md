@@ -1,0 +1,29 @@
+Software in testing. RADE keys. Mode → RADE V1 is FreeDV RADE digital voice from the FreeDV rade_c library. RADE V2 is experimental and does not talk to V1.
+
+Connect sends `AUDIO_START:0`. The text command START is never sent. CW stays in Lyra. Your own callsign and locator stay the two rows in Options → User.
+
+![RADE V1](https://n8sdr1.github.io/STD/screenshots/std-rade-v1.png)
+
+## What it sends
+
+V1 is about 1500 Hz wide. V2 is about 860 Hz. The mic is 16 kHz, the modem is 8 kHz, and decoded speech plays at 48 kHz. Mic and speaker are the Speech devices.
+
+The band chips use the FreeDV Reporter dials and set the sideband over TCI: DIGL on 160, 80, and 40 m, DIGU on 60 m and 30 m and up. Both stations must be on the same sideband. 20 m starts at 14.236 and also has 14.240. 14.236 is digital voice, not SSTV.
+
+TX waits for 240 ms of modem before it plays. The microphone is levelled toward -23 LUFS with a -1 dBFS limiter. The end-of-over carries your callsign from Options → User, coded the way FreeDV codes it. 200 ms of silence follows it before TX drops. RX is green while receiving. TX shows ON AIR. Clicking RX (or TX again) ends the over with the end-of-over and your callsign. Halt is hidden in RADE because it would drop without them.
+
+Heard shows the callsign read from the other station's end-of-over. Offset shows how far that station is from where it should be, in Hz.
+
+Drive 100 is the FreeDV app's level. Set it so ALC barely moves. BPF is the V2 modem band-pass. V1 sends without one. Mic NR runs RNNoise on the microphone before the encoder. BW expand runs the Opus bandwidth expander on decoded speech. Both are on by default.
+
+## Scan
+
+Scan steps the FreeDV Reporter calling dials from 160 m to 10 m. Dwell is 5 to 30 seconds. Stay on sync stops on the first RADE station heard. Right-click Scan to check All bands or any of 160, 80, 60, 40, 20, 17, 15, 12, and 10 m. Extra dials on a band are scanned after that band's reporter dials. A band click, TX, or a mode change stops it. Scan only moves the dial.
+
+## FreeDV Reporter
+
+Options → Network Configuration has FreeDV Reporter, Off until you choose On. On connects to qso.freedv.org only while RADE is the mode.
+
+## Lyra
+
+RADE over Lyra needs Lyra v0.25.36. That build holds the ALC to a peak limiter and keeps the Leveler off in DIGU and DIGL. Earlier Lyra builds reshape the RADE waveform, and other stations cannot decode it.

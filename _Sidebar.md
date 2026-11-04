@@ -1,6 +1,7 @@
 [Home](Home)
 [Modes](Modes)
 [Hell](Hell)
+[RADE](RADE)
 [Macros](Macros)
 [Connect](Connect)
 
