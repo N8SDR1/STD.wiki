@@ -20,7 +20,17 @@ Drive 100 is the FreeDV app's level. Set it so ALC barely moves. BPF is the V2 m
 
 The top bar shows the radio dial in every mode, including JS8. The border is green while receiving, red while transmitting, and gray when the radio is not connected. The digits are centered. DIGU or DIGL is in the box. The box does not tune and does not key.
 
-Under the band chips the row is Mic, Gain, the speech-level bar, Drive, Mic NR, Speaker, Volume, BW expand, then Analog. Gain is 0 to 30 dB before the leveler. 0 leaves the microphone as Windows set it. The bar shows speech peaks after the leveler, from 0 to 1, with a mark at half scale. The trace beside SNR is the last 3 minutes, from -10 to 35 dB. Drive is the modem level and does not move the bar.
+Under the band chips the row is Mic, Gain, the speech-level bar, Drive, Mic NR, Speaker, Volume, BW expand, then Analog. Gain is -10 to 30 dB before the leveler. 0 leaves the microphone as Windows set it. The bar shows speech peaks after the leveler, from 0 to 1, with a mark at half scale. The trace beside SNR is the last 3 minutes, from -10 to 35 dB. Drive is the modem level and does not move the bar.
+
+## Layout
+
+Show columns places Audio, Status, and Waveform side by side. Show rows stacks them, and a narrow window wraps the status row and the audio row. The choice is remembered. Dwell stays beside Stay on sync. RX and TX sit on the waveform row.
+
+The waterfall overlay shows sync, SNR, the RX level, and CLIP. Auto RX is on the audio row.
+
+## Reporter table
+
+The RADE screen lists FreeDV Reporter stations. Columns are Station, Grid, kHz, Mode, SNR, and Message. Filter keeps rows whose station, grid, mode, or message contains the text, and the Filter caption stays while the cursor is in the box. All lists every station. This band keeps the dial's band. A transmitting row is a soft red tint and a receiving row is a soft green tint for about 10 seconds. Double-click a row to tune there. Request QSY asks the selected station to move to this dial. Ignore requests drops inbound QSY requests. Log contact writes the selected row. Saved messages keeps up to 15 reporter messages. TX limit stops a transmit at 3 minutes; 0 leaves it unlimited, and the default is 180 seconds.
 
 ## Scan
 
