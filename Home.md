@@ -1,4 +1,4 @@
-**Shift, Tone, Decode.** Software in testing. Version 0.1.10. Around the shack it also answers to **Sending Transmittal Disease**.
+**Shift, Tone, Decode.** Software in testing. Version 0.1.11. Around the shack it also answers to **Sending Transmittal Disease**.
 
 The real expansion is Shift, Tone, Decode. The other one is the joke. STD is a 64-bit Windows application, a Qt 6.11.1 MSVC digimode console for a TCI radio, currently in the contagious stage: it keys on the bench, it has not finished making the rounds, and the recommended treatment is another shot of bourbon while the modes get proved on the air.
 
@@ -58,6 +58,10 @@ In this build. The map uses the callsign already saved under Options → User. U
 ## WSPRnet
 
 In this build. Options → WSPRnet reports opens the page of stations reported by the callsign already saved under Options → User. Options → Network Configuration can post each WSPR station STD decodes. That post stays off until WSPRnet is set to On. WSPRnet does not ask for a password or a key. There is no second callsign or locator. It does not post your own transmission. It does not send START, and it does not key.
+
+## DXpeditions and the hot list
+
+View → DXpeditions lists announced DX operations from NG3K, filtered to digital modes. A double-click moves STD to that DXpedition's band and digital mode over the existing TCI dial. Tick a call for the hot list on the top bar; Visual or Visual + Voice marks it when STD decodes it. Nothing keys, and START is never sent. Details: [DXpeditions](DXpeditions).
 
 ## File, Halt, and decode
 
