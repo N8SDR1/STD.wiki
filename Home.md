@@ -55,6 +55,8 @@ JS8 receive follows the 15 s period, searches a fraction of a symbol and a coupl
 
 In this build. The map uses the callsign already saved under Options → User. Upload after a decode stays off until Enable is checked under Options → Network Configuration. Antenna is the description sent with each spot. Also send WSPR spots to PSK Reporter stays off until checked. There is no second callsign. It does not send START.
 
+Options → Network Configuration → Show who heard me (PSK Reporter), off until ticked, puts a chip on the status bar: HEARD, the number of stations that reported hearing your callsign (from Options → User) in the last 15 minutes on the band you are on, and the farthest of them, for example "HEARD 23 · 20m · best VK3XX 16400 km". It is green when someone heard you and grey when nobody has. Click it for the list, farthest first: call, country, band, mode, the SNR they heard you at, distance, and time. STD asks PSK Reporter every five minutes, as PSK Reporter asks, and only while you have transmitted in the last half hour; listening sends nothing.
+
 ## WSPRnet
 
 In this build. Options → WSPRnet reports opens the page of stations reported by the callsign already saved under Options → User. Options → Network Configuration can post each WSPR station STD decodes. That post stays off until WSPRnet is set to On. WSPRnet does not ask for a password or a key. There is no second callsign or locator. It does not post your own transmission. It does not send START, and it does not key.
