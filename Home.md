@@ -1,4 +1,4 @@
-**Shift, Tone, Decode.** Software in testing. Version 0.1.11. Around the shack it also answers to **Sending Transmittal Disease**.
+**Shift, Tone, Decode.** Software in testing. Version 0.1.12. Around the shack it also answers to **Sending Transmittal Disease**.
 
 The real expansion is Shift, Tone, Decode. The other one is the joke. STD is a 64-bit Windows application, a Qt 6.11.1 MSVC digimode console for a TCI radio, currently in the contagious stage: it keys on the bench, it has not finished making the rounds, and the recommended treatment is another shot of bourbon while the modes get proved on the air.
 
@@ -67,7 +67,7 @@ View → DXpeditions lists announced DX operations from NG3K, filtered to digita
 
 ## Needed stations
 
-Options → Decode List Options → **Mark Needed Stations**, off until ticked, adds a Need column to the FT8, FT4, FT2, JT65, and Q65 list: **NEW** (deep red) a DXCC entity never worked, **BAND** (amber) an entity not worked on the band you are on, **GRID** (blue) a grid never worked, **GRID+BAND** (light blue) a grid worked but not on this band, **B4** (dim) a call already worked on this band. Worked QSOs count; confirmations do not. Entities come from AD1C's cty.dat, built in; a newer cty.dat in %APPDATA%\N8SDR\STD is used instead.
+Details: [Needed](Needed). Options → Decode List Options → **Mark Needed Stations**, off until ticked, adds a Need column to the FT8, FT4, FT2, JT65, and Q65 list: **NEW** (deep red) a DXCC entity never worked, **BAND** (amber) an entity not worked on the band you are on, **GRID** (blue) a grid never worked, **GRID+BAND** (light blue) a grid worked but not on this band, **B4** (dim) a call already worked on this band. Worked QSOs count; confirmations do not. Entities come from AD1C's cty.dat, built in; a newer cty.dat in %APPDATA%\N8SDR\STD is used instead.
 
 The worked list is set in Options → Log Options → Log file and logger → **Worked list**:
 
