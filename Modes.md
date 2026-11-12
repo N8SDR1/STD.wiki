@@ -42,7 +42,23 @@ Options â†’ Network Configuration. Off and On. On posts each WSPR station S
 
 ## DXpeditions and the hot list
 
-View → DXpeditions lists the announced DX operations from NG3K, filtered to digital modes. A double-click moves STD to that DXpedition's band and digital mode: FT8 (Super Hound when the listing says Fox/Hound), then FT4, RTTY, and PSK (PSK31 unless another rate is named). Tick a call to put it on the hot list, which shows on the top bar right of the dial, marks a call when STD decodes it, and can say it with its own voice on the Options → Speech output device. Click a hot call to put it in the QSO bar; double-click it to tune to where it was heard. Only the dial and mode move. Nothing keys, and START is never sent. The whole description is in [DXpeditions](DXpeditions).
+View → DXpeditions lists the announced DX operations from NG3K, filtered to digital modes. A double-click moves STD to that DXpedition's band and digital mode: FT8 (Super Hound when the listing says Fox/Hound), then FT4, RTTY, and PSK (PSK31 unless another rate is named). Tick a call to put it on the hot list, which shows on the top bar right of the dial, marks a call when STD decodes it, and can say it with its own voice on the Options → Speech output device. Click a hot call to put it in the QSO bar; double-click it to tune to where it was heard. Only the dial and mode move. Nothing keys, and START is never sent. Mark spotted DXpeditions, off until ticked, adds digital cluster spots from Spothole (every 90 or 180 s, kept 10, 20, or 30 minutes): a spotted DXpedition reads SPOTTED with its band and mode, and a double-click goes to the spot. Also check hot list calls does the same for every hot list call, digital spots only, so an SSB or CW station never alerts. The whole description is in [DXpeditions](DXpeditions).
+
+## Needed stations
+
+Options → Decode List Options → **Mark Needed Stations**, off until ticked, adds a Need column to the FT8, FT4, FT2, JT65, and Q65 list: **NEW** (deep red) a DXCC entity never worked, **BAND** (amber) an entity not worked on the band you are on, **GRID** (blue) a grid never worked, **GRID+BAND** (light blue) a grid worked but not on this band, **B4** (dim) a call already worked on this band. Worked QSOs count; confirmations do not. Entities come from AD1C's cty.dat, built in; a newer cty.dat in %APPDATA%\N8SDR\STD is used instead.
+
+The worked list is set in Options → Log Options → Log file and logger → **Worked list**:
+
+- **STD's ADIF file only** (the default).
+- **STD's ADIF file + another ADIF file**: read, never written. WSJT-X's wsjtx_log.adi, or an export from Log4OM, DXKeeper, N1MM, and others. Read again whenever it changes.
+- **STD's ADIF file + SDRLogger+ (live)**: STD asks SDRLogger+ on this PC (127.0.0.1, port 5050 unless changed) for its whole log every five minutes and ten seconds after each QSO, and keeps the last copy so the marks work while SDRLogger+ is closed. Always in step with SDRLogger+, nothing to export.
+
+The same list drives Hide QSO B4. Nothing keys.
+
+## Clock check
+
+STD watches the DT of the FT8, FT4, and FT2 decodes. When the middle of the last few minutes of them is off by more than 1 s (FT8), 0.5 s (FT4), or 0.3 s (FT2), the status bar shows **Clock 1.3 s fast** (or slow) and the status line says so once. It needs eight decodes from two periods. STD does not change the clock: sync it with Windows time, Meinberg NTP, or BktTimeSync.
 
 ## File
 
