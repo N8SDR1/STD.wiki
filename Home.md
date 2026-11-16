@@ -1,4 +1,4 @@
-**Shift, Tone, Decode.** Software in testing. Version 0.1.12. Around the shack it also answers to **Sending Transmittal Disease**.
+**Shift, Tone, Decode.** Software in testing. Version 0.1.13. Around the shack it also answers to **Sending Transmittal Disease**.
 
 The real expansion is Shift, Tone, Decode. The other one is the joke. STD is a 64-bit Windows application, a Qt 6.11.1 MSVC digimode console for a TCI radio, currently in the contagious stage: it keys on the bench, it has not finished making the rounds, and the recommended treatment is another shot of bourbon while the modes get proved on the air.
 
@@ -50,6 +50,10 @@ JS8 receive follows the 15 s period, searches a fraction of a symbol and a coupl
 ## Receive only
 
 **WEFAX-576** receives (IOC 576, 120 lines per minute). Stations are listed by ITU region, with NOAA hours on the frequencies that have them. A click sets the dial 1.9 kHz under the assigned frequency, USB, marker 1900 Hz. Start opens a chart already running, aligned to the top under the toolbar. A click sets the left edge, and Fit, Auto save, and Open folder are on that screen. A 300 Hz start tone opens the picture, a 450 Hz stop tone saves it, and Slant corrects the clock in parts per million, 10 ppm a step. It does not key, and it does not send START.
+
+## QRV
+
+In this build. Options → Network Configuration → QRV is Off until On is selected. On tells [qrvsdr.cc](https://qrvsdr.cc) that this station is QRV: the callsign from Options → User, the band, and the Mode menu (FT8 stays FT8). It posts only while the radio is connected, and sends QRT when you turn it off, disconnect, or quit. Share exact frequency is off until ticked. Options → QRV board lists who is on. There is no second callsign. It does not key, and START is never sent. Details: [QRV](QRV).
 
 ## PSK Reporter
 
