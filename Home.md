@@ -1,4 +1,4 @@
-**Shift, Tone, Decode.** Software in testing. Version 0.1.13. Around the shack it also answers to **Sending Transmittal Disease**.
+**Shift, Tone, Decode.** Software in testing. Version 0.1.14. Around the shack it also answers to **Sending Transmittal Disease**.
 
 The real expansion is Shift, Tone, Decode. The other one is the joke. STD is a 64-bit Windows application, a Qt 6.11.1 MSVC digimode console for a TCI radio, currently in the contagious stage: it keys on the bench, it has not finished making the rounds, and the recommended treatment is another shot of bourbon while the modes get proved on the air.
 
@@ -68,6 +68,12 @@ In this build. Options → WSPRnet reports opens the page of stations reported b
 ## DXpeditions and the hot list
 
 View → DXpeditions lists announced DX operations from NG3K, filtered to digital modes. A double-click moves STD to that DXpedition's band and digital mode over the existing TCI dial. Tick a call for the hot list on the top bar; Visual or Visual + Voice marks it when STD decodes it. Nothing keys, and START is never sent. Mark spotted DXpeditions, off until ticked, adds digital cluster spots from Spothole (every 90 or 180 s, kept 10, 20, or 30 minutes): a spotted DXpedition reads SPOTTED with its band and mode, and a double-click goes to the spot. Also check hot list calls does the same for every hot list call, digital spots only, so an SSB or CW station never alerts. Details: [DXpeditions](DXpeditions).
+
+## My call in a decode
+
+Options → Decode List Options → **Color my call in a decode** is on until you turn it off. A line on the FT8, FT4, FT2, JT65, Q65, and MSK list is colored when it contains the callsign from Options → User, as a whole call. **My call color…** picks that color. The first color is magenta, and it is the one shown when that line is also a needed station. It does not key.
+
+With **TX Confirmation If 73 Or RR73** on, the 73 that answers their RR73 is not written to the log a second time, and it is not sent a second time to SDRLogger+. A later QSO with that station still logs when it has its own start time and a report you sent.
 
 ## Needed stations
 
