@@ -49,6 +49,8 @@ JS8 receive follows the 15 s period, searches a fraction of a symbol and a coupl
 
 ## Receive only
 
+**SSTV** receives and sends pictures. The VIS header picks the mode: Robot 36 and 72, Martin M1 and M2, Scottie S1, S2 and DX, and PD-50 to PD-290. Tuning errors and a fast or slow sound card are corrected, and finished pictures save as PNGs to an RX folder shown beside the picture. To send, pick a picture or a template and a mode; TX keys only when you press it and drops when the picture ends. Templates add text with fonts, outlines and fields such as your call, their call and the report, plus their received picture in a reply, and an optional CW ID follows the picture. Log writes the QSO as mode SSTV, with both reports, to the ADIF log and SDRLogger+. START is never sent.
+
 **WEFAX-576** receives (IOC 576, 120 lines per minute). Stations are listed by ITU region, with NOAA hours on the frequencies that have them. A click sets the dial 1.9 kHz under the assigned frequency, USB, marker 1900 Hz. Start opens a chart already running, aligned to the top under the toolbar. A click sets the left edge, and Fit, Auto save, and Open folder are on that screen. A 300 Hz start tone opens the picture, a 450 Hz stop tone saves it, and Slant corrects the clock in parts per million, 10 ppm a step. It does not key, and it does not send START.
 
 ## QRV
