@@ -1,4 +1,4 @@
-**Shift, Tone, Decode.** Software in testing. Version 0.1.19. Around the shack it also answers to **Sending Transmittal Disease**.
+**Shift, Tone, Decode.** Software in testing. Version 0.1.20. Around the shack it also answers to **Sending Transmittal Disease**.
 
 The real expansion is Shift, Tone, Decode. The other one is the joke. STD is a 64-bit Windows application, a Qt 6.11.1 MSVC digimode console for a TCI radio, currently in the contagious stage: it keys on the bench, it has not finished making the rounds, and the recommended treatment is another shot of bourbon while the modes get proved on the air.
 
@@ -76,6 +76,14 @@ View → DXpeditions lists announced DX operations from NG3K, filtered to digita
 Options → Decode List Options → **Color my call in a decode** is on until you turn it off. A line on the FT8, FT4, FT2, JT65, Q65, and MSK list is colored when it contains the callsign from Options → User, as a whole call. **My call color…** picks that color. The first color is magenta, and it is the one shown when that line is also a needed station. It does not key.
 
 With **TX Confirmation If 73 Or RR73** on, the 73 that answers their RR73 is not written to the log a second time, and it is not sent a second time to SDRLogger+. A later QSO with that station still logs when it has its own start time and a report you sent.
+
+## RX Frequency list
+
+Options → Decode List Options → **Two decode lists** is off until ticked. The second list sits on the right of the Receive pane, beside Transmit. A line is copied there when its audio frequency is within 10 Hz of the RX marker, or the message contains the callsign from Options → User. **CLR RX FREQ** clears that list and leaves the band list. A click moves to that audio frequency. A double-click answers the station. It does not key.
+
+## Line between periods
+
+Options → Decode List Options → **Line between periods** is off until ticked. The list keeps earlier periods, and a line is drawn when the next period starts, with that period's time on it, so the slots stay apart. It is the other choice from **New period clears the message list**: turning one on turns the other off. The same line is drawn on the RX Frequency list. A click on the line does nothing. It does not key.
 
 ## Needed stations
 
