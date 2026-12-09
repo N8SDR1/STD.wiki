@@ -1,4 +1,4 @@
-Software in testing. RADE keys. Mode → RADE V1 is FreeDV RADE digital voice from the FreeDV rade_c library. RADE V2 is experimental and does not talk to V1.
+Software in testing. RADE keys. Mode → RADE V1 is FreeDV RADE digital voice from the FreeDV rade_c library (the same rade_c version the FreeDV app uses, with its end-of-over decoding fix). RADE V2 is experimental and does not talk to V1.
 
 Connect sends `AUDIO_START:0`. The text command START is never sent. CW stays in Lyra. Your own callsign and locator stay the two rows in Options → User.
 
@@ -12,7 +12,7 @@ The band chips use the FreeDV Reporter dials and set the sideband over TCI: DIGL
 
 TX waits for 240 ms of modem before it plays. The microphone is levelled toward -23 LUFS with a -1 dBFS limiter. The end-of-over carries your callsign from Options → User, coded the way FreeDV codes it. 200 ms of silence follows it before TX drops. RX is green while receiving. TX shows ON AIR. Clicking RX (or TX again) ends the over with the end-of-over and your callsign. Halt is hidden in RADE because it would drop without them.
 
-Heard shows the callsign read from the other station's end-of-over. Offset shows how far that station is from where it should be, in Hz.
+Heard shows the callsign read from the other station's end-of-over. The callsign is sent only once, in the end-of-over when that station stops talking, so Heard stays blank during an over and fills in as they unkey. A callsign read this way goes to FreeDV Reporter with the SNR from while the signal was in sync; while in sync with no callsign yet, STD reports an empty call, as the FreeDV app does. Offset shows how far that station is from where it should be, in Hz.
 
 Drive 100 is the FreeDV app's level. Set it so ALC barely moves. BPF is the V2 modem band-pass. V1 sends without one. Mic NR runs RNNoise on the microphone before the encoder. BW expand runs the Opus bandwidth expander on decoded speech. Both are on by default.
 
@@ -30,7 +30,7 @@ The waterfall overlay shows sync, SNR, the RX level, and CLIP. Auto RX is on the
 
 ## Reporter table
 
-The RADE screen lists FreeDV Reporter stations. Columns are Station, Grid, kHz, Mode, SNR, and Message. Filter keeps rows whose station, grid, mode, or message contains the text, and the Filter caption stays while the cursor is in the box. All lists every station. This band keeps the dial's band. A transmitting row is a soft red tint and a receiving row is a soft green tint for about 10 seconds. Double-click a row to tune there. Request QSY asks the selected station to move to this dial. Ignore requests drops inbound QSY requests. Log contact writes the selected row. Saved messages keeps up to 15 reporter messages. TX limit stops a transmit at 3 minutes; 0 leaves it unlimited, and the default is 180 seconds.
+The RADE screen lists FreeDV Reporter stations. Columns are Station, Grid, kHz, Mode, SNR, and Message. Filter keeps rows whose station, grid, mode, or message contains the text, and the Filter caption stays while the cursor is in the box. All lists every station. This band keeps the dial's band. A transmitting row is red, in bold, and a receiving row is a soft green tint for about 10 seconds. Double-click a row to tune there. Request QSY asks the selected station to move to this dial. Ignore requests drops inbound QSY requests. Log contact writes the selected row. Saved messages keeps up to 15 reporter messages. TX limit stops a transmit at 3 minutes; 0 leaves it unlimited, and the default is 180 seconds.
 
 ## Scan
 
