@@ -1,4 +1,4 @@
-**Shift, Tone, Decode.** Software in testing. Version 0.1.24. Around the shack it also answers to **Sending Transmittal Disease**.
+**Shift, Tone, Decode.** Software in testing. Version 0.1.25. Around the shack it also answers to **Sending Transmittal Disease**.
 
 The real expansion is Shift, Tone, Decode. The other one is the joke. STD is a 64-bit Windows application, a Qt 6.11.1 MSVC digimode console for a TCI radio, currently in the contagious stage: it keys on the bench, it has not finished making the rounds, and the recommended treatment is another shot of bourbon while the modes get proved on the air.
 
@@ -61,7 +61,7 @@ In this build. Options → Network Configuration → QRV is Off until On is sele
 
 In this build. The map uses the callsign already saved under Options → User. Upload after a decode stays off until Enable is checked under Options → Network Configuration. Antenna is the description sent with each spot. Also send WSPR spots to PSK Reporter stays off until checked. There is no second callsign. It does not send START.
 
-Options → Network Configuration → Show who heard me (PSK Reporter), off until ticked, puts a chip on the status bar: HEARD, the number of stations that reported hearing your callsign (from Options → User) in the last 15 minutes on the band you are on, and the farthest of them, for example "HEARD 23 · 20m · best VK3XX 16400 km". It is green when someone heard you and grey when nobody has. Click it for the list, farthest first: call, country, band, mode, the SNR they heard you at, distance, and time. STD asks PSK Reporter every five minutes, as PSK Reporter asks, and only while you have transmitted in the last half hour; listening sends nothing. Changing band redraws the chip at once for the new band, and the Need column with it.
+Options → Network Configuration → Show who heard me (PSK Reporter; WSPRnet in WSPR), off until ticked, puts a chip on the status bar: HEARD, the number of stations that reported hearing your callsign (from Options → User) in the last 15 minutes on the band you are on, and the farthest of them, for example "HEARD 23 · 20m · best VK3XX 16400 km". In WSPR the reports come from WSPRnet instead (read through wspr.live), where WSPR receivers send their spots; few send them to PSK Reporter. WSPR looks back 30 minutes, since you transmit only one period in several, and a spot reaches WSPRnet a few minutes after the period ends. It is green when someone heard you and grey when nobody has. Click it for the list, farthest first: call, country, band, mode, the SNR they heard you at, distance, and time. STD asks PSK Reporter every five minutes, as PSK Reporter asks, and only while you have transmitted in the last half hour; listening sends nothing. Changing band redraws the chip at once for the new band, and the Need column with it.
 
 ## WSPRnet
 
