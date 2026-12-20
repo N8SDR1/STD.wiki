@@ -28,7 +28,9 @@ Point STD's worked list at SDRLogger+ and the NEW / BAND / GRID marks always mat
 
 ## Clock check
 
-STD watches the DT of the FT8, FT4, and FT2 decodes. When the middle of the last few minutes of them is off by more than 1 s (FT8), 0.5 s (FT4), or 0.3 s (FT2), the status bar shows **Clock 1.3 s fast** (or slow) and the status line says so once. It needs eight decodes from two periods. STD does not change the clock: sync it with Windows time, Meinberg NTP, or BktTimeSync.
+When STD starts, it asks a time server (time.cloudflare.com, with time.windows.com as a second opinion or a fallback) how far off this PC's clock is. If it is off by more than 1 s (0.5 s in FT4, 0.3 s in FT2), the status bar shows **Clock 3.5 s fast** (or slow) in the modes that run on the UTC clock: FT8, FT4, FT2, JT65, Q65, JS8, WSPR, and MSK. This works with no decodes at all. It asks again only when FT8 signals show for about 2 minutes and nothing decodes; if the clock is right, the status line points to NR, auto notch, and DIGU instead. Click the chip to check again. It also clears by itself a few seconds after the clock is synced. Nothing about the station is sent. Options → Time Synchronization has the switch (on until turned off), Check now, and the last result.
+
+STD also watches the DT of the FT8, FT4, and FT2 decodes. When the middle of the last few minutes of them is off by more than 1 s (FT8), 0.5 s (FT4), or 0.3 s (FT2), the status bar shows **Clock 1.3 s fast** (or slow) and the status line says so once. It needs eight decodes from two periods. STD does not change the clock: sync it with Windows time, Meinberg NTP, or BktTimeSync.
 
 ## Who heard me
 
