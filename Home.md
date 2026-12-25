@@ -1,4 +1,4 @@
-**Shift, Tone, Decode.** Software in testing. Version 0.1.27. Around the shack it also answers to **Sending Transmittal Disease**.
+**Shift, Tone, Decode.** Software in testing. Version 0.1.28. Around the shack it also answers to **Sending Transmittal Disease**.
 
 The real expansion is Shift, Tone, Decode. The other one is the joke. STD is a 64-bit Windows application, a Qt 6.11.1 MSVC digimode console for a TCI radio, currently in the contagious stage: it keys on the bench, it has not finished making the rounds, and the recommended treatment is another shot of bourbon while the modes get proved on the air.
 
@@ -119,7 +119,7 @@ A macro's own tags decide the click. TX keys when Macros key is on. A macro with
 
 Options → Speech has Receive and Transmit. Talk holds on the transmit panel and puts the words in the transmit box. It uses the PC microphone, never the radio, and it does not key. Receive reads the keyboard modes aloud with a Windows voice, not through the radio. Hell, JS8, and the FT8 family are not read. Read received text aloud is off until you turn it on. START is never sent.
 
-Options → Lookup can add a second ADIF file and HamQTH or QRZ. They fill empty QSO-bar fields. Contest mode is off until you tick it. The list is ARRL RTTY Roundup, CQ WW RTTY, NA RTTY Sprint, ARRL Field Day, Feld Hell sprint, Serial number, and Custom. Run and S&P each have F1 to F8. A message keys only when Macros key is on. START is never sent. RTTY, PSK, and QPSK send live. Options → TX Confirmation If 73 Or RR73, on by default, answers their RR73 with 73 in MA Std and MA DX.
+Options → Lookup can add a second ADIF file and HamQTH or QRZ. They fill empty QSO-bar fields, and in RADE show the name and town of the station you click or hear. The RADE screen also has a Map of the listed stations. Contest mode is off until you tick it. The list is ARRL RTTY Roundup, CQ WW RTTY, NA RTTY Sprint, ARRL Field Day, Feld Hell sprint, Serial number, and Custom. Run and S&P each have F1 to F8. A message keys only when Macros key is on. START is never sent. RTTY, PSK, and QPSK send live. Options → TX Confirmation If 73 Or RR73, on by default, answers their RR73 with 73 in MA Std and MA DX.
 
 Options → Log Options can link a logger over WSJT-X UDP. It sends decodes and Status. Accept requests lets a click in the logger work that station. The link does not log by itself. See [Connect](Connect).
 
